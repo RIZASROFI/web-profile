@@ -235,15 +235,14 @@
     .hero-tag .tag-sep { color: var(--muted2); }
     .hero-name-row { margin-bottom: 22px; }
     .hero-name {
-      font-family: var(--serif);
-      font-weight: 400;
+      font-family: var(--display);
+      font-weight: 700;
       font-size: clamp(3.6rem, 8.4vw, 6.6rem);
-      line-height: 0.9;
-      letter-spacing: -0.025em;
+      line-height: 0.98;
+      letter-spacing: -0.045em;
       color: #fff;
     }
     .hero-name .accent {
-      font-style: italic;
       background: linear-gradient(100deg, #f0ffc4 10%, var(--accent) 55%, #9fd22a);
       -webkit-background-clip: text;
       background-clip: text;
@@ -377,51 +376,6 @@
       text-transform: uppercase;
     }
     .photo-placeholder i { font-size: 32px; opacity: 0.4; }
-    .photo-status {
-      position: absolute;
-      left: 50%;
-      bottom: 18px;
-      transform: translateX(-50%);
-      z-index: 2;
-      font-family: var(--mono);
-      font-size: 9.5px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #0b0f04;
-      background: var(--accent);
-      padding: 5px 12px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-    .hero-chip {
-      position: absolute;
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: rgba(12, 15, 19, 0.86);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.9);
-      font-size: 12px;
-      font-weight: 500;
-      white-space: nowrap;
-    }
-    .hero-chip i { font-size: 11px; color: var(--accent); }
-    .hero-chip small {
-      font-family: var(--mono);
-      font-size: 9px;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--muted2);
-      display: block;
-      line-height: 1.4;
-    }
-    .hero-chip-top { top: 34px; left: -34px; }
-    .hero-chip-bottom { bottom: 42px; right: -26px; }
-    .hero-chip-bottom i { color: #8ab4ff; }
 
     /* ---------- MARQUEE ---------- */
     .marquee {
@@ -1086,8 +1040,6 @@
     /* ---------- RESPONSIVE ---------- */
     @media (max-width: 1000px) {
       #hero { gap: 40px; padding: 140px 24px 60px; }
-      .hero-chip-top { left: -12px; }
-      .hero-chip-bottom { right: -8px; }
     }
     @media (max-width: 900px) {
       #hero {
@@ -1130,9 +1082,6 @@
       .hero-name { font-size: clamp(3rem, 15vw, 4.4rem); }
       .hero-stats { gap: 24px; margin-top: 34px; padding-top: 24px; }
       .hero-stat-num { font-size: 26px; }
-      .hero-chip { font-size: 11px; padding: 8px 12px; }
-      .hero-chip-top { top: 16px; left: -8px; }
-      .hero-chip-bottom { bottom: 20px; right: -6px; }
       .section-title { font-size: clamp(2.1rem, 10vw, 2.8rem); margin-bottom: 34px; gap: 14px; }
       .section-title .line { width: 36px; }
       .project-card-detail, .project-card-detail:first-child { padding: 22px; }
@@ -1294,9 +1243,9 @@ nav {
 }
 
 .hero-name {
-  font-size: clamp(4rem, 9.2vw, 7.4rem);
-  line-height: 0.86;
-  letter-spacing: -0.035em;
+  font-size: clamp(3.8rem, 8.6vw, 6.9rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
 }
 .hero-name .accent {
   background-image: linear-gradient(100deg, #f4ffd4 0%, var(--accent) 38%, #9bd629 70%, #e6ff9b 100%);
@@ -1410,25 +1359,6 @@ nav {
     linear-gradient(180deg, transparent 50%, rgba(4, 5, 10, 0.85)),
     radial-gradient(120% 60% at 50% 100%, rgba(215, 255, 99, 0.10), transparent 60%);
 }
-.photo-status {
-  bottom: 16px;
-  font-size: 9px;
-  font-weight: 600;
-  box-shadow: 0 10px 26px -12px rgba(215, 255, 99, 0.9);
-}
-.hero-chip {
-  background: rgba(10, 13, 18, 0.82);
-  border-color: rgba(255, 255, 255, 0.14);
-  box-shadow:
-    0 18px 44px -20px rgba(0, 0, 0, 0.95),
-    inset 0 1px 0 rgba(255, 255, 255, 0.07);
-  animation: chipFloat 7s ease-in-out infinite;
-}
-.hero-chip-bottom { animation-delay: -3.5s; }
-@keyframes chipFloat {
-  50% { transform: translateY(-8px); }
-}
-
 .hero-scroll {
   position: absolute;
   left: 24px;
@@ -1855,7 +1785,6 @@ footer::after {
     border-radius: 20px;
     background: rgba(7, 9, 13, 0.97);
   }
-  .hero-chip { animation: none; }
 }
 @media (max-width: 640px) {
   #hero { padding: 120px 18px 56px; gap: 44px; }
@@ -1868,11 +1797,6 @@ footer::after {
   .hero-stat-num { font-size: 24px; }
   .hero-stat-num em { font-size: 17px; }
   .hero-stat-label { font-size: 8px; letter-spacing: 0.1em; }
-  .hero-chip { padding: 8px 11px; font-size: 10.5px; }
-  .hero-chip small { font-size: 8px; }
-  .hero-chip-top { top: 12px; left: -4px; }
-  .hero-chip-bottom { bottom: 14px; right: -4px; }
-  .hero-chip { display: none; }
   .section-label { font-size: 8.5px; margin-bottom: 16px; }
   .section-title { font-size: clamp(2.1rem, 10.5vw, 2.9rem); }
   .section-title .line { display: none; }
@@ -1894,10 +1818,28 @@ footer::after {
   .hero-stat-num { font-size: 21px; }
   .hero-btns { gap: 9px; }
   .hero-btns .btn { flex: 1 1 100%; justify-content: center; }
-  .hero-chip-top { top: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .orbs span, .hero-chip, .hero-photo-wrap::before, .hero-name .accent { animation: none !important; }
+  .orbs span, .hero-photo-wrap::before, .hero-name .accent { animation: none !important; }
+}
+
+/* ---------- PERFORMA SCROLL (HP / LAYAR KECIL) ---------- */
+@media (hover: none), (max-width: 900px) {
+  /* efek fixed + blur + blend itu sumber utama scroll tersendat di HP */
+  .orbs, .grain { display: none; }
+  .bg-grid { background-size: 56px 56px; }
+  nav, nav.scrolled, .nav-links {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: rgba(7, 9, 13, 0.95);
+  }
+  .reveal {
+    filter: none;
+    transform: translateY(14px);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+  }
+  .hero-photo-wrap::before, .hero-name .accent { animation: none; }
+  .scroll-bar span { box-shadow: none; }
 }
 
   </style>
@@ -1939,12 +1881,12 @@ footer::after {
 
     <p class="hero-title">
       Mahasiswa Teknologi Informasi <span class="slash">/</span> <strong>Politeknik Negeri Lampung</strong>
-      <span class="slash">/</span> Keamanan Siber
+      <span class="slash">/</span> Cyber Security
     </p>
 
     <p class="hero-desc">
       Bersemangat di bidang teknologi dengan pengalaman 3+ tahun, berfokus pada
-      Keamanan Siber dan membangun solusi digital yang inovatif. Berdomisili di
+      Cyber Security dan membangun solusi digital yang inovatif. Berdomisili di
       Natar, Lampung Selatan.
     </p>
 
@@ -1978,16 +1920,7 @@ footer::after {
           <i class="fas fa-user"></i>
           <span>tambah foto</span>
         </div>
-        <div class="photo-status">Keamanan Siber &middot; Lampung</div>
       </div>
-    </div>
-    <div class="hero-chip hero-chip-top">
-      <i class="fas fa-shield-halved"></i>
-      <div>Keamanan Siber<small>Fokus</small></div>
-    </div>
-    <div class="hero-chip hero-chip-bottom">
-      <i class="fas fa-location-dot"></i>
-      <div>Natar, Lampung<small>Domisili</small></div>
     </div>
   </div>
   <a class="hero-scroll" href="#about" aria-label="Gulir ke bagian tentang">
@@ -1997,24 +1930,24 @@ footer::after {
 
 <div class="marquee">
   <div class="marquee-track">
-      <span class="marquee-item">Keamanan Siber</span>
-      <span class="marquee-item">Uji Penetrasi</span>
+      <span class="marquee-item">Cyber Security</span>
+      <span class="marquee-item">Penetration Testing</span>
       <span class="marquee-item">Python</span>
       <span class="marquee-item">Django</span>
       <span class="marquee-item">React</span>
-      <span class="marquee-item">Komputasi Awan</span>
-      <span class="marquee-item">Rekayasa AI</span>
+      <span class="marquee-item">Cloud Computing</span>
+      <span class="marquee-item">AI Engineering</span>
       <span class="marquee-item">IoT</span>
-      <span class="marquee-item">Desain UI / UX</span>
-      <span class="marquee-item">Keamanan Siber</span>
-      <span class="marquee-item">Uji Penetrasi</span>
+      <span class="marquee-item">UI / UX Design</span>
+      <span class="marquee-item">Cyber Security</span>
+      <span class="marquee-item">Penetration Testing</span>
       <span class="marquee-item">Python</span>
       <span class="marquee-item">Django</span>
       <span class="marquee-item">React</span>
-      <span class="marquee-item">Komputasi Awan</span>
-      <span class="marquee-item">Rekayasa AI</span>
+      <span class="marquee-item">Cloud Computing</span>
+      <span class="marquee-item">AI Engineering</span>
       <span class="marquee-item">IoT</span>
-      <span class="marquee-item">Desain UI / UX</span>
+      <span class="marquee-item">UI / UX Design</span>
   </div>
 </div>
 
@@ -2026,8 +1959,8 @@ footer::after {
   <h2 class="section-title">Tentang Saya <span class="line"></span></h2>
   <div class="about-grid reveal">
     <div class="about-text">
-      <p>Halo! Saya <strong style="color:#fff">Riza Asrofi</strong>, pelajar dari Natar, Lampung Selatan. Saat ini saya menempuh pendidikan di Politeknik Negeri Lampung dengan jurusan Teknologi Informasi.</p>
-      <p>Saya memiliki ketertarikan besar pada teknologi, khususnya di bidang Keamanan Siber. Saya percaya teknologi dapat menghadirkan solusi inovatif untuk berbagai masalah di masyarakat dan industri, sekaligus menjadi jembatan menuju kehidupan yang lebih baik.</p>
+      <p>Halo! Saya <strong style="color:#fff">Riza Asrofi</strong>, mahasiswa asal Natar, Lampung Selatan. Saat ini saya menempuh pendidikan di Politeknik Negeri Lampung, jurusan Teknologi Informasi.</p>
+      <p>Saya memiliki ketertarikan besar pada teknologi, khususnya di bidang Cyber Security. Saya percaya teknologi dapat menghadirkan solusi inovatif untuk berbagai masalah di masyarakat dan industri, sekaligus menjadi jembatan menuju kehidupan yang lebih baik.</p>
       <p>Dengan pengalaman lebih dari 3 tahun, saya aktif mengembangkan kemampuan di berbagai bidang seperti keamanan siber, pengembangan web, dan komputasi awan.</p>
     </div>
     <div class="info-card">
@@ -2070,7 +2003,7 @@ footer::after {
         <div class="info-icon"><i class="fas fa-shield-alt"></i></div>
         <div>
           <div class="info-label">Fokus</div>
-          <div class="info-val"><span class="badge">Keamanan Siber</span></div>
+          <div class="info-val"><span class="badge">Cyber Security</span></div>
         </div>
       </div>
     </div>
@@ -2089,12 +2022,12 @@ footer::after {
     <div class="skill-cat reveal">
       <div class="skill-cat-header">
         <i class="skill-cat-icon fas fa-shield-halved"></i>
-        <span class="skill-cat-title">Keamanan & DevOps</span>
+        <span class="skill-cat-title">Security & DevOps</span>
       </div>
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/kalilinux/ffffff" alt=""> Keamanan Siber
+            <img src="https://cdn.simpleicons.org/kalilinux/ffffff" alt=""> Cyber Security
           </span>
           <span class="skill-pct">85%</span>
         </div>
@@ -2112,7 +2045,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/n8n/ffffff" alt=""> Otomasi N8N
+            <img src="https://cdn.simpleicons.org/n8n/ffffff" alt=""> N8N Automation
           </span>
           <span class="skill-pct">80%</span>
         </div>
@@ -2129,7 +2062,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/html5/e34c26" alt=""> Pengembangan Web
+            <img src="https://cdn.simpleicons.org/html5/e34c26" alt=""> Web Development
           </span>
           <span class="skill-pct">95%</span>
         </div>
@@ -2147,7 +2080,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/figma/a259ff" alt=""> Desainer UI/UX
+            <img src="https://cdn.simpleicons.org/figma/a259ff" alt=""> UI/UX Designer
           </span>
           <span class="skill-pct">90%</span>
         </div>
@@ -2164,7 +2097,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <i class="fas fa-cloud" style="color:#63b3ed;font-size:16px;"></i> Komputasi Awan
+            <i class="fas fa-cloud" style="color:#63b3ed;font-size:16px;"></i> Cloud Computing
           </span>
           <span class="skill-pct">90%</span>
         </div>
@@ -2173,7 +2106,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/flutter/54c5f8" alt=""> Pengembangan Mobile
+            <img src="https://cdn.simpleicons.org/flutter/54c5f8" alt=""> Mobile Development
           </span>
           <span class="skill-pct">85%</span>
         </div>
@@ -2194,7 +2127,7 @@ footer::after {
     <div class="skill-cat reveal">
       <div class="skill-cat-header">
         <i class="skill-cat-icon fas fa-database"></i>
-        <span class="skill-cat-title">Backend & Basis Data</span>
+        <span class="skill-cat-title">Backend & Database</span>
       </div>
       <div class="skill-item">
         <div class="skill-info">
@@ -2220,12 +2153,12 @@ footer::after {
     <div class="skill-cat reveal">
       <div class="skill-cat-header">
         <i class="skill-cat-icon fas fa-brain"></i>
-        <span class="skill-cat-title">AI & Perkakas</span>
+        <span class="skill-cat-title">AI & Tools</span>
       </div>
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <i class="fas fa-wand-magic-sparkles" style="color:#a855f7;font-size:16px;"></i> Rekayasa Prompt
+            <i class="fas fa-wand-magic-sparkles" style="color:#a855f7;font-size:16px;"></i> Prompt Engineering
           </span>
           <span class="skill-pct">90%</span>
         </div>
@@ -2565,7 +2498,7 @@ footer::after {
           <span class="project-tech-item">Astra DB</span>
           <span class="project-tech-item">Google Generative AI Embeddings</span>
           <span class="project-tech-item">RAG</span>
-          <span class="project-tech-item">Rekayasa Prompt</span>
+          <span class="project-tech-item">Prompt Engineering</span>
           <span class="project-tech-item">Vector Database</span>
         </div>
       </div>
@@ -2667,10 +2600,10 @@ footer::after {
         <i class="fas fa-shield-alt"></i>
       </div>
       <div class="cert-body">
-        <div class="cert-title">Keamanan Siber — Waskita Manunggal Siber Tournament 2026</div>
+        <div class="cert-title">Cyber Security — Waskita Manunggal Siber Tournament 2026</div>
         <div class="cert-issuer">Pussiberad TNI Angkatan Darat</div>
         <div class="cert-desc">Diselenggarakan dalam rangka HUT ke-6 Pusat Siber TNI Angkatan Darat (Pussiberad) 2026</div>
-        <button onclick="openModal('certifications/siber.png', 'Keamanan Siber — Pussiberad TNI AD 2026')" class="cert-img-link">
+        <button onclick="openModal('certifications/siber.png', 'Cyber Security — Pussiberad TNI AD 2026')" class="cert-img-link">
           <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
@@ -2681,10 +2614,10 @@ footer::after {
         <i class="fas fa-cloud"></i>
       </div>
       <div class="cert-body">
-        <div class="cert-title">Komputasi Awan — Pelatihan Gen AI & Komputasi Awan</div>
+        <div class="cert-title">Cloud Computing — Pelatihan Gen AI & Cloud Computing</div>
         <div class="cert-issuer">Pemerintah Provinsi Lampung</div>
         <div class="cert-desc">Pelatihan Generative AI dan Cloud Computing yang diselenggarakan Pemerintah Provinsi Lampung, 2025</div>
-        <button onclick="openModal('certifications/cloud.png', 'Komputasi Awan — Pemprov Lampung 2026')" class="cert-img-link">
+        <button onclick="openModal('certifications/cloud.png', 'Cloud Computing — Pemprov Lampung 2026')" class="cert-img-link">
           <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
@@ -2770,7 +2703,7 @@ footer::after {
   <div class="section-label">05 / pengalaman</div>
   <h2 class="section-title">Pengalaman <span class="line"></span></h2>    <div class="exp-card reveal">
       <div class="exp-year">Berlangsung</div>
-      <div class="exp-role">Penggemar & Praktisi Keamanan Siber</div>
+      <div class="exp-role">Penggemar & Praktisi Cyber Security</div>
     <div class="exp-place">Independen · Natar, Lampung</div>
     <div class="exp-desc">
       Berfokus membangun keahlian di bidang keamanan siber selama lebih dari 3 tahun,
@@ -2877,7 +2810,7 @@ footer::after {
 <!-- FOOTER -->
 <footer>
   <a class="to-top" href="#hero">Kembali ke atas <i class="fas fa-arrow-up"></i></a>
-  <p>Dibuat dengan <span>♥</span> oleh <span>Riza Asrofi</span> · 2026</p>
+  <p><span>Riza Asrofi</span> · 2026</p>
   <p style="margin-top:4px">Politeknik Negeri Lampung · Teknologi Informasi</p>
 </footer>
 
@@ -3059,7 +2992,7 @@ if (!reduceMotion) {
   });
 
   const heroVisual = document.querySelector('.hero-visual');
-  if (heroVisual && window.matchMedia('(min-width: 901px)').matches) {
+  if (heroVisual && finePointer && window.matchMedia('(min-width: 901px)').matches) {
     window.addEventListener('scroll', () => {
       const y = window.scrollY;
       if (y < 1000) heroVisual.style.transform = 'translateY(' + (y * 0.04).toFixed(1) + 'px)';
