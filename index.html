@@ -1310,6 +1310,62 @@
   <h2 class="section-title">Projects <span class="line"></span></h2>
 
   <div class="projects-grid">
+    <!-- Cynteltika AI -->
+    <div class="project-card-detail reveal">
+      <div class="project-detail-header">
+        <div class="project-detail-icon" style="background:rgba(56,189,248,0.15);color:#38bdf8;">
+          <i class="fas fa-shield-virus"></i>
+        </div>
+        <div class="project-detail-meta">
+          <div class="project-detail-title">Cynteltika AI — Digital Information Threat Intelligence</div>
+          <div class="project-detail-sub">Kartika Cyber Hackathon 2026 — Cyber Sosial</div>
+          <div class="project-detail-company">Pussiberad TNI AD × Codepolitan · Competition 2026</div>
+        </div>
+      </div>
+
+      <div class="project-detail-section">
+        <div class="project-detail-label">Features</div>
+        <ul class="project-features">
+          <li>Two analysis modes — paste an article URL for automatic extraction, or submit raw text (including captions copied from social media posts) with an optional title and publisher</li>
+          <li>Source validation and SSRF protection: only http/https URLs, internal hosts and IP addresses blocked, 3 MB page limit, and a minimum of 8 words for manual text</li>
+          <li>Seven-stage processing pipeline: ingest &amp; validation → content extraction → heuristic analysis → fact-check lookup → claim verification → evidence-based decision → storage</li>
+          <li>Narrative index combining heuristic hoax/fact signals with a local IndoBERT model (30% weight), shown as a separate indicator and never treated as evidence of truth</li>
+          <li>Evidence-Based Decision Engine (EBDE) weighing relevance, credibility, recency, and domain independence — detecting conflicting findings, ignoring duplicates, and withholding a verdict when evidence is insufficient</li>
+          <li>Dashboard with status distribution, latest analyses, and a filterable analysis history plus a full audit trail of findings, claims, sources, and decision traces</li>
+        </ul>
+      </div>
+
+      <div class="project-detail-section">
+        <div class="project-detail-label">Technologies</div>
+        <div class="project-tech-stack">
+          <span class="project-tech-item">Python</span>
+          <span class="project-tech-item">Trafilatura</span>
+          <span class="project-tech-item">BeautifulSoup</span>
+          <span class="project-tech-item">IndoBERT</span>
+          <span class="project-tech-item">Google Gemini</span>
+          <span class="project-tech-item">Exa</span>
+          <span class="project-tech-item">MAFINDO Yudistira</span>
+          <span class="project-tech-item">Google Fact Check Tools</span>
+          <span class="project-tech-item">EBDE</span>
+          <span class="project-tech-item">Local Database</span>
+        </div>
+      </div>
+
+      <div class="project-detail-section">
+        <div class="project-detail-label">More Information</div>
+        <div class="project-impact">
+          <i class="fas fa-trophy" style="margin-right:6px"></i>
+          Built for the <strong>Cyber Sosial</strong> category of the <strong>Kartika Cyber Hackathon 2026</strong>, Cynteltika AI makes digital information threat intelligence accessible to the public. Every verdict is <em>evidence-based</em> rather than a legal judgement — claims are only verified against real open-source passages retrieved through Exa, and the system deliberately holds back a verdict (marked <em>Belum dinilai</em>) when the available evidence is not yet sufficient or convergent.
+        </div>
+      </div>
+
+      <div class="project-detail-section">
+        <button onclick="openGallery(['projects/Dashboard.png', 'projects/Analisis.png', 'projects/Alur%20Pemrosesan.png', 'projects/Riwayat%20Analisis.png', 'projects/Layanan%20dan%20Data%20yang%20digunakan.png', 'projects/Status%20Analisis.png'], 'Cynteltika AI — Digital Information Threat Intelligence')" class="project-screenshot-link">
+          <i class="fas fa-images"></i> View Gallery (6 images)
+        </button>
+      </div>
+    </div>
+
     <div class="project-card-detail reveal">
       <div class="project-detail-header">
         <div class="project-detail-icon" style="background:rgba(72,187,120,0.15);color:#48bb78;">
@@ -1630,6 +1686,20 @@
   <h2 class="section-title">Certifications <span class="line"></span></h2>
 
   <div class="cert-grid">
+
+    <div class="cert-card reveal">
+      <div class="cert-icon" style="background:rgba(56,189,248,0.15);color:#38bdf8;">
+        <i class="fas fa-trophy"></i>
+      </div>
+      <div class="cert-body">
+        <div class="cert-title">Kartika Cyber Hackathon 2026 — Cyber Sosial</div>
+        <div class="cert-issuer">Pussiberad TNI AD × Codepolitan</div>
+        <div class="cert-desc">Participant certificate as a member of team Cynteltika Hackathon Lampung in the Kartika Cyber Hackathon 2026, 24 November 2026</div>
+        <button onclick="openModal('certifications/Kartika.jpg', 'Kartika Cyber Hackathon 2026 — Cyber Sosial')" class="cert-img-link">
+          <i class="fas fa-expand"></i> View Certificate
+        </button>
+      </div>
+    </div>
 
     <div class="cert-card reveal">
       <div class="cert-icon" style="background:rgba(252,92,101,0.15);color:#fc5c65;">
