@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Riza Asrofi — Portfolio</title>
+  <title>Riza Asrofi — Portofolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -1783,20 +1783,6 @@ footer {
   position: relative;
   border-top: 1px solid var(--border);
 }
-footer::before {
-  content: 'RIZA ASROFI';
-  display: block;
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: clamp(2.6rem, 12vw, 8.6rem);
-  line-height: 0.82;
-  letter-spacing: -0.05em;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.10);
-  text-align: center;
-  margin-bottom: 34px;
-  user-select: none;
-}
 footer::after {
   content: '';
   position: absolute;
@@ -1855,7 +1841,7 @@ footer::after {
   .orbs span { filter: blur(70px); opacity: 0.4; }
 }
 @media (max-width: 900px) {
-  #hero { padding: 136px 22px 72px; gap: 52px; }
+  #hero { grid-template-columns: 1fr; min-height: 0; padding: 136px 22px 72px; gap: 52px; }
   .hero-visual { max-width: 400px; }
   .hero-scroll { display: none; }
   .section-title { margin-bottom: 36px; }
@@ -1873,6 +1859,8 @@ footer::after {
 }
 @media (max-width: 640px) {
   #hero { padding: 120px 18px 56px; gap: 44px; }
+  .hero-visual { max-width: 340px; }
+  .profile-photo { aspect-ratio: 1 / 1.08; }
   .hero-name { font-size: clamp(3.1rem, 16.5vw, 4.6rem); }
   .hero-desc { font-size: 15px; }
   .hero-stats { grid-template-columns: repeat(3, 1fr); padding: 14px 2px; }
@@ -1884,6 +1872,7 @@ footer::after {
   .hero-chip small { font-size: 8px; }
   .hero-chip-top { top: 12px; left: -4px; }
   .hero-chip-bottom { bottom: 14px; right: -4px; }
+  .hero-chip { display: none; }
   .section-label { font-size: 8.5px; margin-bottom: 16px; }
   .section-title { font-size: clamp(2.1rem, 10.5vw, 2.9rem); }
   .section-title .line { display: none; }
@@ -1897,7 +1886,6 @@ footer::after {
   .exp-card { padding-left: 36px; padding-bottom: 36px; }
   .exp-card::before { left: 5px; }
   .exp-card::after { left: 0; }
-  footer::before { font-size: clamp(2.4rem, 15vw, 4rem); margin-bottom: 26px; }
   .skills-categories { gap: 14px; }
   .skill-cat { padding: 22px 20px; }
 }
@@ -1927,56 +1915,56 @@ footer::after {
 <!-- NAV -->
 <nav id="nav">
   <div class="nav-logo"><span>//</span>riza.asrofi</div>
-  <button class="hamburger" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+  <button class="hamburger" aria-label="Buka menu navigasi" onclick="document.querySelector('.nav-links').classList.toggle('open')">
     <i class="fas fa-bars"></i>
   </button>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#certifications">Certifications</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#skills">Keahlian</a></li>
+    <li><a href="#projects">Proyek</a></li>
+    <li><a href="#certifications">Sertifikasi</a></li>
+    <li><a href="#experience">Pengalaman</a></li>
+    <li><a href="#contact">Kontak</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
 <section id="hero">
   <div class="hero-content">
-    <div class="hero-tag">Available for collaboration</div>
+    <div class="hero-tag">Terbuka untuk kolaborasi</div>
 
     <div class="hero-name-row">
       <h1 class="hero-name">Riza<br><span class="accent">Asrofi</span></h1>
     </div>
 
     <p class="hero-title">
-      IT Student <span class="slash">/</span> <strong>Politeknik Negeri Lampung</strong>
-      <span class="slash">/</span> Cyber Security
+      Mahasiswa Teknologi Informasi <span class="slash">/</span> <strong>Politeknik Negeri Lampung</strong>
+      <span class="slash">/</span> Keamanan Siber
     </p>
 
     <p class="hero-desc">
-      Passionate about technology with 3+ years of experience, focused on
-      Cyber Security and building innovative digital solutions. Based in
-      Natar, South Lampung.
+      Bersemangat di bidang teknologi dengan pengalaman 3+ tahun, berfokus pada
+      Keamanan Siber dan membangun solusi digital yang inovatif. Berdomisili di
+      Natar, Lampung Selatan.
     </p>
 
     <div class="hero-btns">
-      <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-up-right-from-square"></i></a>
-      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      <a href="#projects" class="btn btn-primary">Lihat Proyek <i class="fas fa-arrow-up-right-from-square"></i></a>
+      <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
     </div>
 
     <div class="hero-stats">
       <div>
         <div class="hero-stat-num">3<em>+</em></div>
-        <div class="hero-stat-label">Years Experience</div>
+        <div class="hero-stat-label">Tahun Pengalaman</div>
       </div>
       <div>
         <div class="hero-stat-num">7</div>
-        <div class="hero-stat-label">Projects Built</div>
+        <div class="hero-stat-label">Proyek Dibuat</div>
       </div>
       <div>
         <div class="hero-stat-num">8</div>
-        <div class="hero-stat-label">Certifications</div>
+        <div class="hero-stat-label">Sertifikasi</div>
       </div>
     </div>
   </div>
@@ -1988,45 +1976,45 @@ footer::after {
              onload="this.style.display='block';this.parentElement.querySelector('.photo-placeholder').style.display='none'">
         <div class="photo-placeholder">
           <i class="fas fa-user"></i>
-          <span>add photo</span>
+          <span>tambah foto</span>
         </div>
-        <div class="photo-status">Cyber Security &middot; Lampung</div>
+        <div class="photo-status">Keamanan Siber &middot; Lampung</div>
       </div>
     </div>
     <div class="hero-chip hero-chip-top">
       <i class="fas fa-shield-halved"></i>
-      <div>Cyber Security<small>Focus area</small></div>
+      <div>Keamanan Siber<small>Fokus</small></div>
     </div>
     <div class="hero-chip hero-chip-bottom">
       <i class="fas fa-location-dot"></i>
-      <div>Natar, Lampung<small>Based in</small></div>
+      <div>Natar, Lampung<small>Domisili</small></div>
     </div>
   </div>
-  <a class="hero-scroll" href="#about" aria-label="Scroll to about section">
-    <span class="hero-scroll-dot"></span> scroll to explore
+  <a class="hero-scroll" href="#about" aria-label="Gulir ke bagian tentang">
+    <span class="hero-scroll-dot"></span> gulir untuk melihat
   </a>
 </section>
 
 <div class="marquee">
   <div class="marquee-track">
-      <span class="marquee-item">Cyber Security</span>
-      <span class="marquee-item">Penetration Testing</span>
+      <span class="marquee-item">Keamanan Siber</span>
+      <span class="marquee-item">Uji Penetrasi</span>
       <span class="marquee-item">Python</span>
       <span class="marquee-item">Django</span>
       <span class="marquee-item">React</span>
-      <span class="marquee-item">Cloud Computing</span>
-      <span class="marquee-item">AI Engineering</span>
+      <span class="marquee-item">Komputasi Awan</span>
+      <span class="marquee-item">Rekayasa AI</span>
       <span class="marquee-item">IoT</span>
-      <span class="marquee-item">UI / UX Design</span>
-      <span class="marquee-item">Cyber Security</span>
-      <span class="marquee-item">Penetration Testing</span>
+      <span class="marquee-item">Desain UI / UX</span>
+      <span class="marquee-item">Keamanan Siber</span>
+      <span class="marquee-item">Uji Penetrasi</span>
       <span class="marquee-item">Python</span>
       <span class="marquee-item">Django</span>
       <span class="marquee-item">React</span>
-      <span class="marquee-item">Cloud Computing</span>
-      <span class="marquee-item">AI Engineering</span>
+      <span class="marquee-item">Komputasi Awan</span>
+      <span class="marquee-item">Rekayasa AI</span>
       <span class="marquee-item">IoT</span>
-      <span class="marquee-item">UI / UX Design</span>
+      <span class="marquee-item">Desain UI / UX</span>
   </div>
 </div>
 
@@ -2034,55 +2022,55 @@ footer::after {
 
 <!-- ABOUT -->
 <section id="about">
-  <div class="section-label">01 / about</div>
-  <h2 class="section-title">About Me <span class="line"></span></h2>
+  <div class="section-label">01 / tentang</div>
+  <h2 class="section-title">Tentang Saya <span class="line"></span></h2>
   <div class="about-grid reveal">
     <div class="about-text">
-      <p>Hello! I'm <strong style="color:#fff">Riza Asrofi</strong>, a student from Natar, South Lampung. I'm currently pursuing my education at Politeknik Negeri Lampung, majoring in Information Technology.</p>
-      <p>I have a strong passion for technology, especially in the field of Cyber Security. I believe that technology can provide innovative solutions to various problems in society and industry, while serving as a bridge toward a better life.</p>
-      <p>With over 3 years of experience, I actively develop my skills across various areas including cyber security, web development, and cloud computing.</p>
+      <p>Halo! Saya <strong style="color:#fff">Riza Asrofi</strong>, pelajar dari Natar, Lampung Selatan. Saat ini saya menempuh pendidikan di Politeknik Negeri Lampung dengan jurusan Teknologi Informasi.</p>
+      <p>Saya memiliki ketertarikan besar pada teknologi, khususnya di bidang Keamanan Siber. Saya percaya teknologi dapat menghadirkan solusi inovatif untuk berbagai masalah di masyarakat dan industri, sekaligus menjadi jembatan menuju kehidupan yang lebih baik.</p>
+      <p>Dengan pengalaman lebih dari 3 tahun, saya aktif mengembangkan kemampuan di berbagai bidang seperti keamanan siber, pengembangan web, dan komputasi awan.</p>
     </div>
     <div class="info-card">
       <div class="info-row">
         <div class="info-icon"><i class="fas fa-user"></i></div>
         <div>
-          <div class="info-label">Name</div>
+          <div class="info-label">Nama</div>
           <div class="info-val">Riza Asrofi</div>
         </div>
       </div>
       <div class="info-row">
         <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
         <div>
-          <div class="info-label">Location</div>
-          <div class="info-val">Natar, South Lampung</div>
+          <div class="info-label">Lokasi</div>
+          <div class="info-val">Natar, Lampung Selatan</div>
         </div>
       </div>
       <div class="info-row">
         <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
         <div>
-          <div class="info-label">University</div>
+          <div class="info-label">Kampus</div>
           <div class="info-val">Politeknik Negeri Lampung</div>
         </div>
       </div>
       <div class="info-row">
         <div class="info-icon"><i class="fas fa-book"></i></div>
         <div>
-          <div class="info-label">Major</div>
-          <div class="info-val">Information Technology</div>
+          <div class="info-label">Jurusan</div>
+          <div class="info-val">Teknologi Informasi</div>
         </div>
       </div>
       <div class="info-row">
         <div class="info-icon"><i class="fas fa-clock"></i></div>
         <div>
-          <div class="info-label">Experience</div>
-          <div class="info-val">3+ Years</div>
+          <div class="info-label">Pengalaman</div>
+          <div class="info-val">3+ Tahun</div>
         </div>
       </div>
       <div class="info-row">
         <div class="info-icon"><i class="fas fa-shield-alt"></i></div>
         <div>
-          <div class="info-label">Focus</div>
-          <div class="info-val"><span class="badge">Cyber Security</span></div>
+          <div class="info-label">Fokus</div>
+          <div class="info-val"><span class="badge">Keamanan Siber</span></div>
         </div>
       </div>
     </div>
@@ -2093,20 +2081,20 @@ footer::after {
 
 <!-- SKILLS -->
 <section id="skills">
-  <div class="section-label">02 / skills</div>
-  <h2 class="section-title">Skills <span class="line"></span></h2>
+  <div class="section-label">02 / keahlian</div>
+  <h2 class="section-title">Keahlian <span class="line"></span></h2>
   <div class="skills-categories">
 
     <!-- Security -->
     <div class="skill-cat reveal">
       <div class="skill-cat-header">
         <i class="skill-cat-icon fas fa-shield-halved"></i>
-        <span class="skill-cat-title">Security & DevOps</span>
+        <span class="skill-cat-title">Keamanan & DevOps</span>
       </div>
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/kalilinux/ffffff" alt=""> Cyber Security
+            <img src="https://cdn.simpleicons.org/kalilinux/ffffff" alt=""> Keamanan Siber
           </span>
           <span class="skill-pct">85%</span>
         </div>
@@ -2141,7 +2129,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/html5/e34c26" alt=""> Web Development
+            <img src="https://cdn.simpleicons.org/html5/e34c26" alt=""> Pengembangan Web
           </span>
           <span class="skill-pct">95%</span>
         </div>
@@ -2159,7 +2147,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/figma/a259ff" alt=""> UI/UX Designer
+            <img src="https://cdn.simpleicons.org/figma/a259ff" alt=""> Desainer UI/UX
           </span>
           <span class="skill-pct">90%</span>
         </div>
@@ -2176,7 +2164,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <i class="fas fa-cloud" style="color:#63b3ed;font-size:16px;"></i> Cloud Computing
+            <i class="fas fa-cloud" style="color:#63b3ed;font-size:16px;"></i> Komputasi Awan
           </span>
           <span class="skill-pct">90%</span>
         </div>
@@ -2185,7 +2173,7 @@ footer::after {
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <img src="https://cdn.simpleicons.org/flutter/54c5f8" alt=""> Mobile Dev
+            <img src="https://cdn.simpleicons.org/flutter/54c5f8" alt=""> Pengembangan Mobile
           </span>
           <span class="skill-pct">85%</span>
         </div>
@@ -2206,7 +2194,7 @@ footer::after {
     <div class="skill-cat reveal">
       <div class="skill-cat-header">
         <i class="skill-cat-icon fas fa-database"></i>
-        <span class="skill-cat-title">Backend & Database</span>
+        <span class="skill-cat-title">Backend & Basis Data</span>
       </div>
       <div class="skill-item">
         <div class="skill-info">
@@ -2232,12 +2220,12 @@ footer::after {
     <div class="skill-cat reveal">
       <div class="skill-cat-header">
         <i class="skill-cat-icon fas fa-brain"></i>
-        <span class="skill-cat-title">AI & Tools</span>
+        <span class="skill-cat-title">AI & Perkakas</span>
       </div>
       <div class="skill-item">
         <div class="skill-info">
           <span class="skill-name">
-            <i class="fas fa-wand-magic-sparkles" style="color:#a855f7;font-size:16px;"></i> Prompt Engineering
+            <i class="fas fa-wand-magic-sparkles" style="color:#a855f7;font-size:16px;"></i> Rekayasa Prompt
           </span>
           <span class="skill-pct">90%</span>
         </div>
@@ -2279,8 +2267,8 @@ footer::after {
 
 <!-- PROJECTS -->
 <section id="projects">
-  <div class="section-label">03 / projects</div>
-  <h2 class="section-title">Projects <span class="line"></span></h2>
+  <div class="section-label">03 / proyek</div>
+  <h2 class="section-title">Proyek <span class="line"></span></h2>
 
   <div class="projects-grid">
     <!-- Cynteltika AI -->
@@ -2290,26 +2278,26 @@ footer::after {
           <i class="fas fa-shield-virus"></i>
         </div>
         <div class="project-detail-meta">
-          <div class="project-detail-title">Cynteltika AI — Digital Information Threat Intelligence</div>
+          <div class="project-detail-title">Cynteltika AI — Intelijen Ancaman Informasi Digital</div>
           <div class="project-detail-sub">Kartika Cyber Hackathon 2026 — Cyber Sosial</div>
-          <div class="project-detail-company">Pussiberad TNI AD × Codepolitan · Competition 2026</div>
+          <div class="project-detail-company">Pussiberad TNI AD × Codepolitan · Kompetisi 2026</div>
         </div>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>Two analysis modes — paste an article URL for automatic extraction, or submit raw text (including captions copied from social media posts) with an optional title and publisher</li>
-          <li>Source validation and SSRF protection: only http/https URLs, internal hosts and IP addresses blocked, 3 MB page limit, and a minimum of 8 words for manual text</li>
-          <li>Seven-stage processing pipeline: ingest &amp; validation → content extraction → heuristic analysis → fact-check lookup → claim verification → evidence-based decision → storage</li>
-          <li>Narrative index combining heuristic hoax/fact signals with a local IndoBERT model (30% weight), shown as a separate indicator and never treated as evidence of truth</li>
-          <li>Evidence-Based Decision Engine (EBDE) weighing relevance, credibility, recency, and domain independence — detecting conflicting findings, ignoring duplicates, and withholding a verdict when evidence is insufficient</li>
-          <li>Dashboard with status distribution, latest analyses, and a filterable analysis history plus a full audit trail of findings, claims, sources, and decision traces</li>
+          <li>Dua mode analisis — tempel URL artikel untuk ekstraksi otomatis, atau kirim teks mentah (termasuk caption yang disalin dari unggahan media sosial) dengan judul dan penerbit opsional</li>
+          <li>Validasi sumber dan perlindungan SSRF: hanya URL http/https, host internal dan alamat IP diblokir, batas halaman 3 MB, serta minimal 8 kata untuk teks manual</li>
+          <li>Pipeline pemrosesan tujuh tahap: pengambilan &amp; validasi → ekstraksi konten → analisis heuristik → pencarian fact-check → verifikasi klaim → keputusan berbasis bukti → penyimpanan</li>
+          <li>Indeks naratif yang menggabungkan sinyal heuristik hoaks/fakta dengan model IndoBERT lokal (bobot 30%), ditampilkan sebagai indikator terpisah dan tidak pernah dianggap sebagai bukti kebenaran</li>
+          <li>Evidence-Based Decision Engine (EBDE) yang menimbang relevansi, kredibilitas, kebaruan, dan independensi domain — mendeteksi temuan yang bertentangan, mengabaikan duplikat, dan menahan putusan saat bukti belum memadai</li>
+          <li>Dasbor berisi distribusi status, analisis terbaru, dan riwayat analisis yang dapat difilter, plus jejak audit lengkap atas temuan, klaim, sumber, dan alur keputusan</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">Python</span>
           <span class="project-tech-item">Trafilatura</span>
@@ -2325,16 +2313,16 @@ footer::after {
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-trophy" style="margin-right:6px"></i>
-          Built for the <strong>Cyber Sosial</strong> category of the <strong>Kartika Cyber Hackathon 2026</strong>, Cynteltika AI makes digital information threat intelligence accessible to the public. Every verdict is <em>evidence-based</em> rather than a legal judgement — claims are only verified against real open-source passages retrieved through Exa, and the system deliberately holds back a verdict (marked <em>Belum dinilai</em>) when the available evidence is not yet sufficient or convergent.
+          Dibangun untuk kategori <strong>Cyber Sosial</strong> pada <strong>Kartika Cyber Hackathon 2026</strong>, Cynteltika AI membuat intelijen ancaman informasi digital dapat diakses publik. Setiap putusan bersifat <em>berbasis bukti</em>, bukan penilaian hukum — klaim hanya diverifikasi terhadap kutipan open-source nyata yang diambil melalui Exa, dan sistem sengaja menahan putusan (ditandai <em>Belum dinilai</em>) ketika bukti yang tersedia belum cukup atau belum konvergen.
         </div>
       </div>
 
       <div class="project-detail-section">
         <button onclick="openGallery(['projects/Dashboard.png', 'projects/Analisis.png', 'projects/Alur%20Pemrosesan.png', 'projects/Riwayat%20Analisis.png', 'projects/Layanan%20dan%20Data%20yang%20digunakan.png', 'projects/Status%20Analisis.png'], 'Cynteltika AI — Digital Information Threat Intelligence')" class="project-screenshot-link">
-          <i class="fas fa-images"></i> View Gallery (6 images)
+          <i class="fas fa-images"></i> Lihat Galeri (6 gambar)
         </button>
       </div>
     </div>
@@ -2345,26 +2333,26 @@ footer::after {
           <i class="fas fa-calculator"></i>
         </div>
         <div class="project-detail-meta">
-          <div class="project-detail-title">Automated General Journal System</div>
+          <div class="project-detail-title">Sistem Jurnal Umum Otomatis</div>
           <div class="project-detail-sub">PT Lentera Anugerah Dimensi</div>
-          <div class="project-detail-company">Tanjung Karang, Bandar Lampung · MBKM Internship 2026</div>
+          <div class="project-detail-company">Tanjung Karang, Bandar Lampung · Magang MBKM 2026</div>
         </div>
       </div>
 
       
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>Automated general journal structure with columns for No, Date, Description, Debit, Credit, and auto-calculated Total</li>
-          <li>Interactive dialog-based transaction input — admin staff input data without directly editing the spreadsheet</li>
-          <li>Automatic PDF export to Google Drive with file naming based on export date</li>
-          <li>Data reset to clear journal contents without damaging the template structure — template can be reused indefinitely</li>
-          <li>Sheet re-setup to rebuild the entire template structure anytime with one click through a custom menu</li>
+          <li>Struktur jurnal umum otomatis dengan kolom No, Tanggal, Keterangan, Debit, Kredit, dan Total yang dihitung otomatis</li>
+          <li>Input transaksi interaktif berbasis dialog — staf admin mengisi data tanpa mengedit spreadsheet secara langsung</li>
+          <li>Ekspor PDF otomatis ke Google Drive dengan nama file berdasarkan tanggal ekspor</li>
+          <li>Reset data untuk membersihkan isi jurnal tanpa merusak struktur template — template dapat digunakan terus-menerus</li>
+          <li>Penyiapan ulang sheet untuk membangun kembali seluruh struktur template kapan saja dengan satu klik melalui menu khusus</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">Google Apps Script</span>
           <span class="project-tech-item">Google Spreadsheet</span>
@@ -2376,16 +2364,16 @@ footer::after {
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-rocket" style="margin-right:6px"></i>
-          The administrative staff of PT Lentera Anugerah Dimensi can now record daily financial transactions more quickly, neatly, and in a structured manner. The template does not need to be replaced every period — simply export to PDF for archiving, then reset to start a new period. All features are accessible directly from the Google Spreadsheet toolbar without requiring any special technical skills.
+          Staf administrasi PT Lentera Anugerah Dimensi kini dapat mencatat transaksi keuangan harian lebih cepat, rapi, dan terstruktur. Template tidak perlu diganti setiap periode — cukup ekspor ke PDF untuk pengarsipan, lalu reset untuk memulai periode baru. Semua fitur dapat diakses langsung dari toolbar Google Spreadsheet tanpa membutuhkan keterampilan teknis khusus.
         </div>
       </div>
 
       <div class="project-detail-section">
-        <button onclick="openModal('projects/Jurnal.png', 'Automated General Journal System — PT Lentera Anugerah Dimensi')" class="project-screenshot-link">
-          <i class="fas fa-expand"></i> View Screenshot
+        <button onclick="openModal('projects/Jurnal.png', 'Sistem Jurnal Umum Otomatis — PT Lentera Anugerah Dimensi')" class="project-screenshot-link">
+          <i class="fas fa-expand"></i> Lihat Tangkapan Layar
         </button>
       </div>
     </div>
@@ -2399,24 +2387,24 @@ footer::after {
         <div class="project-detail-meta">
           <div class="project-detail-title">Sistem Informasi Manajemen (SIMAN)</div>
           <div class="project-detail-sub">PT Lentera Anugerah Dimensi</div>
-          <div class="project-detail-company">Tanjung Karang, Bandar Lampung · MBKM Internship 2026</div>
+          <div class="project-detail-company">Tanjung Karang, Bandar Lampung · Magang MBKM 2026</div>
         </div>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>ERP-concept company management information system integrating all modules into one centralized platform</li>
-          <li>Employee data management module (Manajemen Data Karyawan) for organizing staff records</li>
-          <li>Finance module with general journal and monthly summary reports (Jurnal Umum & Ringkasan Bulanan)</li>
-          <li>Goods in / goods out module (Barang Masuk & Barang Keluar) for tracking inventory transactions</li>
-          <li>Project progress module to monitor ongoing project developments</li>
-          <li>Add, edit, delete (CRUD), search, and data filtering on every module — with report export to PDF format</li>
+          <li>Sistem informasi manajemen perusahaan berkonsep ERP yang mengintegrasikan seluruh modul dalam satu platform terpusat</li>
+          <li>Modul Manajemen Data Karyawan untuk mengelola data staf</li>
+          <li>Modul keuangan dengan Jurnal Umum &amp; Ringkasan Bulanan</li>
+          <li>Modul Barang Masuk &amp; Barang Keluar untuk melacak transaksi inventaris</li>
+          <li>Modul progres proyek untuk memantau perkembangan proyek yang sedang berjalan</li>
+          <li>Tambah, ubah, hapus (CRUD), pencarian, dan filter data di setiap modul — dengan ekspor laporan ke format PDF</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">Python</span>
           <span class="project-tech-item">Django</span>
@@ -2429,16 +2417,16 @@ footer::after {
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-rocket" style="margin-right:6px"></i>
-          This system was developed during an MBKM internship at <strong>PT Lentera Anugerah Dimensi</strong> to unify employee, financial, inventory, and project data into a single centralized platform. Built with Python and the Django framework over a PostgreSQL database, it replaces scattered manual record-keeping with structured, integrated workflows — every module supports add, edit, delete, search, data filtering, and PDF report export.
+          Sistem ini dikembangkan selama magang MBKM di <strong>PT Lentera Anugerah Dimensi</strong> untuk menyatukan data karyawan, keuangan, inventaris, dan proyek ke dalam satu platform terpusat. Dibangun dengan Python dan framework Django di atas basis data PostgreSQL, sistem ini menggantikan pencatatan manual yang tersebar dengan alur kerja terstruktur dan terintegrasi — setiap modul mendukung tambah, ubah, hapus, pencarian, filter data, dan ekspor laporan PDF.
         </div>
       </div>
 
       <div class="project-detail-section">
         <button onclick="openGallery(['projects/Siman%20Login.jpeg', 'projects/Siman%20Dashboard.jpeg', 'projects/Siman%20Projects.jpeg'], 'Sistem Informasi Manajemen — PT Lentera Anugerah Dimensi')" class="project-screenshot-link">
-          <i class="fas fa-images"></i> View Gallery (3 images)
+          <i class="fas fa-images"></i> Lihat Galeri (3 gambar)
         </button>
       </div>
     </div>
@@ -2450,26 +2438,26 @@ footer::after {
           <i class="fas fa-mobile-screen"></i>
         </div>
         <div class="project-detail-meta">
-          <div class="project-detail-title">Smart Water Quality Monitoring and Automatic Water Replacement System for Comet Goldfish</div>
-          <div class="project-detail-sub">ICSIT 2025 — Research Publication</div>
-          <div class="project-detail-company">Politeknik Negeri Lampung · International Conference 2025</div>
+          <div class="project-detail-title">Sistem Pemantauan Kualitas Air dan Penggantian Air Otomatis untuk Ikan Mas Koki</div>
+          <div class="project-detail-sub">ICSIT 2025 — Publikasi Penelitian</div>
+          <div class="project-detail-company">Politeknik Negeri Lampung · Konferensi Internasional 2025</div>
         </div>
       </div>
 
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>Real-time monitoring of water quality parameters (temperature, pH, turbidity, TDS, ammonia levels)</li>
-          <li>Automatic water replacement triggered when parameters exceed safe thresholds</li>
-          <li>Mobile application interface with live dashboard and historical data visualization</li>
-          <li>IoT sensor integration with Arduino-based hardware for continuous data acquisition</li>
-          <li>Push notifications and alerts when water quality deteriorates</li>
+          <li>Pemantauan real-time parameter kualitas air (suhu, pH, kekeruhan, TDS, kadar amonia)</li>
+          <li>Penggantian air otomatis yang dipicu saat parameter melewati ambang batas aman</li>
+          <li>Antarmuka aplikasi mobile dengan dasbor langsung dan visualisasi data historis</li>
+          <li>Integrasi sensor IoT dengan perangkat keras berbasis Arduino untuk akuisisi data berkelanjutan</li>
+          <li>Notifikasi push dan peringatan saat kualitas air menurun</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">Flutter</span>
           <span class="project-tech-item">Arduino</span>
@@ -2481,16 +2469,16 @@ footer::after {
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-award" style="margin-right:6px"></i>
-          This research was presented and published at the <strong>International Conference on Computer Science and Information Technology (ICSIT) 2025</strong>. The system offers an affordable, automated solution for comet goldfish farmers to maintain optimal water quality, reducing fish mortality rates and improving overall aquaculture productivity through real-time monitoring and automatic water replacement.
+          Penelitian ini dipresentasikan dan diterbitkan pada <strong>International Conference on Computer Science and Information Technology (ICSIT) 2025</strong>. Sistem ini menawarkan solusi otomatis yang terjangkau bagi peternak ikan mas koki untuk menjaga kualitas air optimal, menurunkan angka kematian ikan, dan meningkatkan produktivitas akuakultur melalui pemantauan real-time serta penggantian air otomatis.
         </div>
       </div>
 
       <div class="project-detail-section">
-        <button onclick="openModal('projects/Mobile.jpeg', 'Smart Water Quality Monitoring — ICSIT 2025')" class="project-screenshot-link">
-          <i class="fas fa-expand"></i> View Screenshot
+        <button onclick="openModal('projects/Mobile.jpeg', 'Pemantauan Kualitas Air — ICSIT 2025')" class="project-screenshot-link">
+          <i class="fas fa-expand"></i> Lihat Tangkapan Layar
         </button>
       </div>
     </div>
@@ -2504,24 +2492,24 @@ footer::after {
         <div class="project-detail-meta">
           <div class="project-detail-title">Penerapan Deep Learning untuk Deteksi Penyakit Daun Jagung Berdasarkan Citra Menggunakan Arsitektur Convolutional Neural Network (CNN)</div>
           <div class="project-detail-sub">Kreanova Bang Radin 2025</div>
-          <div class="project-detail-company">Pemerintah Kabupaten Lampung Selatan · Competition 2025</div>
+          <div class="project-detail-company">Pemerintah Kabupaten Lampung Selatan · Kompetisi 2025</div>
         </div>
       </div>
 
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>Real-time classification of corn leaf diseases from uploaded images</li>
-          <li>Optimized CNN architecture for plant disease detection</li>
-          <li>Corn leaf image dataset covering various types of diseases</li>
-          <li>Simple and easy-to-use interface for farmers</li>
-          <li>Detection results include accuracy level and treatment recommendations</li>
+          <li>Klasifikasi penyakit daun jagung secara real-time dari gambar yang diunggah</li>
+          <li>Arsitektur CNN yang dioptimalkan untuk deteksi penyakit tanaman</li>
+          <li>Dataset gambar daun jagung yang mencakup berbagai jenis penyakit</li>
+          <li>Antarmuka sederhana dan mudah digunakan oleh petani</li>
+          <li>Hasil deteksi mencakup tingkat akurasi dan rekomendasi penanganan</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">Python</span>
           <span class="project-tech-item">TensorFlow / Keras</span>
@@ -2532,16 +2520,16 @@ footer::after {
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-trophy" style="margin-right:6px"></i>
-          This project was submitted to the <strong>Kreanova Bang Radin 2025</strong> competition organized by the Government of South Lampung Regency as an AI-based agricultural technology innovation to help corn farmers detect plant diseases quickly and accurately.
+          Proyek ini diajukan pada kompetisi <strong>Kreanova Bang Radin 2025</strong> yang diselenggarakan Pemerintah Kabupaten Lampung Selatan sebagai inovasi teknologi pertanian berbasis AI untuk membantu petani jagung mendeteksi penyakit tanaman secara cepat dan akurat.
         </div>
       </div>
 
       <div class="project-detail-section">
-        <button onclick="openGallery(['projects/Upload.jpeg', 'projects/Hasil1.jpeg', 'projects/Hasil2.jpeg'], 'Corn Leaf Disease Detection — Kreanova Bang Radin 2025')" class="project-screenshot-link">
-          <i class="fas fa-images"></i> View Gallery (3 images)
+        <button onclick="openGallery(['projects/Upload.jpeg', 'projects/Hasil1.jpeg', 'projects/Hasil2.jpeg'], 'Deteksi Penyakit Daun Jagung — Kreanova Bang Radin 2025')" class="project-screenshot-link">
+          <i class="fas fa-images"></i> Lihat Galeri (3 gambar)
         </button>
       </div>
     </div>
@@ -2553,46 +2541,46 @@ footer::after {
           <i class="fas fa-diagram-project"></i>
         </div>
         <div class="project-detail-meta">
-          <div class="project-detail-title">Onboarding Buddy System: AI Assistant Berbasis RAG untuk Onboarding Karyawan Baru</div>
-          <div class="project-detail-sub">Hacktiv8 Capstone Project</div>
+          <div class="project-detail-title">Onboarding Buddy System: Asisten AI Berbasis RAG untuk Onboarding Karyawan Baru</div>
+          <div class="project-detail-sub">Proyek Capstone Hacktiv8</div>
           <div class="project-detail-company">Hacktiv8 · AI Engineering Program 2026</div>
         </div>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>Real-time question answering for new employees based on internal HR documents</li>
-          <li>Retrieval-Augmented Generation (RAG) pipeline connecting language model with company knowledge base</li>
-          <li>Custom prompt engineering with grounding rules to prevent AI hallucination</li>
-          <li>Semantic document search using vector database for accurate context retrieval</li>
-          <li>Multi-turn chat memory to maintain conversation context</li>
+          <li>Tanya jawab real-time bagi karyawan baru berdasarkan dokumen internal HR</li>
+          <li>Pipeline Retrieval-Augmented Generation (RAG) yang menghubungkan model bahasa dengan basis pengetahuan perusahaan</li>
+          <li>Rekayasa prompt khusus dengan aturan grounding untuk mencegah halusinasi AI</li>
+          <li>Pencarian semantik dokumen menggunakan vector database untuk pengambilan konteks yang akurat</li>
+          <li>Memori obrolan multi-turn untuk menjaga konteks percakapan</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">Langflow</span>
           <span class="project-tech-item">Astra DB</span>
           <span class="project-tech-item">Google Generative AI Embeddings</span>
           <span class="project-tech-item">RAG</span>
-          <span class="project-tech-item">Prompt Engineering</span>
+          <span class="project-tech-item">Rekayasa Prompt</span>
           <span class="project-tech-item">Vector Database</span>
         </div>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-graduation-cap" style="margin-right:6px"></i>
-          This project was developed as a capstone submission for the <strong>Hacktiv8 AI Engineering program</strong> using Langflow, a visual flow builder for AI applications. The system implements a Retrieval-Augmented Generation (RAG) architecture connected to a vector database (Astra DB) containing company HR documents, enabling new employees to get instant, accurate answers grounded in official company sources instead of generic AI responses — helping accelerate onboarding and reduce repetitive queries to the HR team.
+          Proyek ini dikembangkan sebagai tugas capstone program <strong>Hacktiv8 AI Engineering</strong> menggunakan Langflow, pembangun alur visual untuk aplikasi AI. Sistem menerapkan arsitektur Retrieval-Augmented Generation (RAG) yang terhubung ke vector database (Astra DB) berisi dokumen HR perusahaan, sehingga karyawan baru mendapat jawaban instan dan akurat yang bersumber dari dokumen resmi perusahaan alih-alih jawaban AI generik — mempercepat onboarding dan mengurangi pertanyaan berulang ke tim HR.
         </div>
       </div>
 
       <div class="project-detail-section">
-        <button onclick="openGallery(['projects/Flow.jpeg', 'projects/Prompt%20Template.jpeg', 'projects/Playground.jpeg'], 'Onboarding Buddy System — Hacktiv8 Capstone Project')" class="project-screenshot-link">
-          <i class="fas fa-images"></i> View Gallery (3 images)
+        <button onclick="openGallery(['projects/Flow.jpeg', 'projects/Prompt%20Template.jpeg', 'projects/Playground.jpeg'], 'Onboarding Buddy System — Proyek Capstone Hacktiv8')" class="project-screenshot-link">
+          <i class="fas fa-images"></i> Lihat Galeri (3 gambar)
         </button>
       </div>
     </div>
@@ -2606,23 +2594,23 @@ footer::after {
         <div class="project-detail-meta">
           <div class="project-detail-title">Chatbot Onboarding NOC Berbasis RAG (Retrieval-Augmented Generation)</div>
           <div class="project-detail-sub">PT PLN Icon Plus Sumbagsel</div>
-          <div class="project-detail-company">Network Operation Center · Academic Research 2026</div>
+          <div class="project-detail-company">Network Operation Center · Penelitian Akademik 2026</div>
         </div>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Features</div>
+        <div class="project-detail-label">Fitur</div>
         <ul class="project-features">
-          <li>Question-answering chatbot that helps new employees and interns through the onboarding process at the Network Operation Center (NOC) unit</li>
-          <li>Document ingestion workflow that automatically pulls internal documents from Google Drive and indexes them into a vector store</li>
-          <li>RAG pipeline built on the n8n low-code platform, connecting the vector store with Google Gemini for embeddings and LLM responses</li>
-          <li>Transparent fallback mechanism that still answers from general knowledge when the requested information is not available in the internal documents</li>
-          <li>Source attribution on every answer, so users can tell whether a response came from internal documents or general knowledge</li>
+          <li>Chatbot tanya jawab yang membantu karyawan baru dan peserta magang melalui proses onboarding di unit Network Operation Center (NOC)</li>
+          <li>Alur ingestion dokumen yang otomatis mengambil dokumen internal dari Google Drive dan mengindeksnya ke vector store</li>
+          <li>Pipeline RAG yang dibangun di platform low-code n8n, menghubungkan vector store dengan Google Gemini untuk embedding dan respons LLM</li>
+          <li>Mekanisme fallback transparan yang tetap menjawab dari pengetahuan umum ketika informasi yang diminta tidak tersedia di dokumen internal</li>
+          <li>Atribusi sumber pada setiap jawaban, sehingga pengguna dapat mengetahui apakah respons berasal dari dokumen internal atau pengetahuan umum</li>
         </ul>
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">Technologies</div>
+        <div class="project-detail-label">Teknologi</div>
         <div class="project-tech-stack">
           <span class="project-tech-item">n8n</span>
           <span class="project-tech-item">Google Gemini</span>
@@ -2634,16 +2622,16 @@ footer::after {
       </div>
 
       <div class="project-detail-section">
-        <div class="project-detail-label">More Information</div>
+        <div class="project-detail-label">Informasi</div>
         <div class="project-impact">
           <i class="fas fa-graduation-cap" style="margin-right:6px"></i>
-          This project is an academic research work with a paper submitted to the <strong>ROUTERS journal (Politeknik Negeri Lampung)</strong>. It applies a Retrieval-Augmented Generation approach to onboarding at the <strong>PT PLN Icon Plus Sumbagsel</strong> Network Operation Center, so new staff and interns receive instant answers grounded in official internal documents. When a question falls outside the internal knowledge base, the system transparently falls back to general knowledge while clearly labeling the source of each answer.
+          Proyek ini merupakan karya penelitian akademik dengan paper yang diajukan ke <strong>jurnal ROUTERS (Politeknik Negeri Lampung)</strong>. Penelitian ini menerapkan pendekatan Retrieval-Augmented Generation untuk onboarding di Network Operation Center <strong>PT PLN Icon Plus Sumbagsel</strong>, sehingga staf dan peserta magang baru memperoleh jawaban instan yang bersumber dari dokumen internal resmi. Ketika pertanyaan berada di luar basis pengetahuan internal, sistem secara transparan beralih ke pengetahuan umum sambil menandai sumber setiap jawaban dengan jelas.
         </div>
       </div>
 
       <div class="project-detail-section">
         <button onclick="openGallery(['projects/Workflow%20n8n.png', 'projects/Output1.png', 'projects/Output2.png'], 'Chatbot Onboarding NOC Berbasis RAG — PT PLN Icon Plus Sumbagsel')" class="project-screenshot-link">
-          <i class="fas fa-images"></i> View Gallery (3 images)
+          <i class="fas fa-images"></i> Lihat Galeri (3 gambar)
         </button>
       </div>
     </div>
@@ -2655,8 +2643,8 @@ footer::after {
 
 <!-- CERTIFICATIONS -->
 <section id="certifications">
-  <div class="section-label">04 / certifications</div>
-  <h2 class="section-title">Certifications <span class="line"></span></h2>
+  <div class="section-label">04 / sertifikasi</div>
+  <h2 class="section-title">Sertifikasi <span class="line"></span></h2>
 
   <div class="cert-grid">
 
@@ -2667,9 +2655,9 @@ footer::after {
       <div class="cert-body">
         <div class="cert-title">Kartika Cyber Hackathon 2026 — Cyber Sosial</div>
         <div class="cert-issuer">Pussiberad TNI AD × Codepolitan</div>
-        <div class="cert-desc">Participant certificate as a member of team Cynteltika Hackathon Lampung in the Kartika Cyber Hackathon 2026, 24 November 2026</div>
+        <div class="cert-desc">Sertifikat peserta sebagai anggota tim Cynteltika Hackathon Lampung pada Kartika Cyber Hackathon 2026, 24 November 2026</div>
         <button onclick="openModal('certifications/Kartika.jpg', 'Kartika Cyber Hackathon 2026 — Cyber Sosial')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2679,11 +2667,11 @@ footer::after {
         <i class="fas fa-shield-alt"></i>
       </div>
       <div class="cert-body">
-        <div class="cert-title">Cyber Security — Waskita Manunggal Siber Tournament 2026</div>
+        <div class="cert-title">Keamanan Siber — Waskita Manunggal Siber Tournament 2026</div>
         <div class="cert-issuer">Pussiberad TNI Angkatan Darat</div>
-        <div class="cert-desc">Held in commemoration of the 6th Anniversary of the Indonesian Army Cyber Center (Pussiberad) 2026</div>
-        <button onclick="openModal('certifications/siber.png', 'Cyber Security — Pussiberad TNI AD 2026')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+        <div class="cert-desc">Diselenggarakan dalam rangka HUT ke-6 Pusat Siber TNI Angkatan Darat (Pussiberad) 2026</div>
+        <button onclick="openModal('certifications/siber.png', 'Keamanan Siber — Pussiberad TNI AD 2026')" class="cert-img-link">
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2693,11 +2681,11 @@ footer::after {
         <i class="fas fa-cloud"></i>
       </div>
       <div class="cert-body">
-        <div class="cert-title">Cloud Computing — Pelatihan Gen AI & Cloud Computing</div>
+        <div class="cert-title">Komputasi Awan — Pelatihan Gen AI & Komputasi Awan</div>
         <div class="cert-issuer">Pemerintah Provinsi Lampung</div>
-        <div class="cert-desc">Generative AI and Cloud Computing training organized by the Government of Lampung Province, 2025</div>
-        <button onclick="openModal('certifications/cloud.png', 'Cloud Computing — Pemprov Lampung 2026')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+        <div class="cert-desc">Pelatihan Generative AI dan Cloud Computing yang diselenggarakan Pemerintah Provinsi Lampung, 2025</div>
+        <button onclick="openModal('certifications/cloud.png', 'Komputasi Awan — Pemprov Lampung 2026')" class="cert-img-link">
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2709,9 +2697,9 @@ footer::after {
       <div class="cert-body">
         <div class="cert-title">CCNA (Cisco Certified Network Associate)</div>
         <div class="cert-issuer">Politeknik Negeri Lampung</div>
-        <div class="cert-desc">CCNA networking certification organized by Politeknik Negeri Lampung, 2025</div>
+        <div class="cert-desc">Sertifikasi jaringan CCNA yang diselenggarakan Politeknik Negeri Lampung, 2025</div>
         <button onclick="openModal('certifications/CCNA.png', 'CCNA — Politeknik Negeri Lampung 2025')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2723,9 +2711,9 @@ footer::after {
       <div class="cert-body">
         <div class="cert-title">Cloud Architecting — AWS Academy</div>
         <div class="cert-issuer">AWS Academy</div>
-        <div class="cert-desc">Cloud Architecting certification from AWS Academy, 2025</div>
+        <div class="cert-desc">Sertifikasi Cloud Architecting dari AWS Academy, 2025</div>
         <button onclick="openModal('certifications/AWS.png', 'Cloud Architecting — AWS Academy 2025')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2735,11 +2723,11 @@ footer::after {
         <i class="fas fa-tint"></i>
       </div>
       <div class="cert-body">
-        <div class="cert-title">Smart Water Quality Monitoring and Automatic Water Replacement System for Comet Goldfish</div>
+        <div class="cert-title">Sistem Pemantauan Kualitas Air dan Penggantian Air Otomatis untuk Ikan Mas Koki</div>
         <div class="cert-issuer">ICSIT (International Conference on Computer Science and Information Technology)</div>
-        <div class="cert-desc">Participant Certificate — organized by ICSIT 2025</div>
-        <button onclick="openModal('certifications/ICSIT.jpeg', 'ICSIT 2025 — Smart Water Quality Monitoring')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+        <div class="cert-desc">Sertifikat peserta — diselenggarakan oleh ICSIT 2025</div>
+        <button onclick="openModal('certifications/ICSIT.jpeg', 'ICSIT 2025 — Pemantauan Kualitas Air')" class="cert-img-link">
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2749,11 +2737,11 @@ footer::after {
         <i class="fab fa-python"></i>
       </div>
       <div class="cert-body">
-        <div class="cert-title">Getting Started with Python Programming — Dicoding</div>
-        <div class="cert-issuer">Dicoding Indonesia (Authorized Google Developers Training Partner)</div>
-        <div class="cert-desc">Python programming fundamentals course covering data structures, control flow, OOP, unit testing, and popular libraries — 60 hours, 2026</div>
-        <button onclick="openModal('certifications/Python.jpg', 'Getting Started with Python Programming — Dicoding')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+        <div class="cert-title">Memulai Pemrograman dengan Python — Dicoding</div>
+        <div class="cert-issuer">Dicoding Indonesia (Mitra Pelatihan Resmi Google Developers)</div>
+        <div class="cert-desc">Kursus dasar pemrograman Python yang mencakup struktur data, alur kontrol, OOP, unit testing, dan library populer — 60 jam, 2026</div>
+        <button onclick="openModal('certifications/Python.jpg', 'Memulai Pemrograman dengan Python — Dicoding')" class="cert-img-link">
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2765,9 +2753,9 @@ footer::after {
       <div class="cert-body">
         <div class="cert-title">AI Automation</div>
         <div class="cert-issuer">Hacktiv8</div>
-        <div class="cert-desc">AI automation certification from Hacktiv8, 2026</div>
+        <div class="cert-desc">Sertifikasi otomasi AI dari Hacktiv8, 2026</div>
         <button onclick="openModal('certifications/Certificate%20AI%20Automation.jpg', 'AI Automation — Hacktiv8 2026')" class="cert-img-link">
-          <i class="fas fa-expand"></i> View Certificate
+          <i class="fas fa-expand"></i> Lihat Sertifikat
         </button>
       </div>
     </div>
@@ -2779,35 +2767,35 @@ footer::after {
 
 <!-- EXPERIENCE -->
 <section id="experience">
-  <div class="section-label">05 / experience</div>
-  <h2 class="section-title">Experience <span class="line"></span></h2>    <div class="exp-card reveal">
-      <div class="exp-year">Ongoing</div>
-      <div class="exp-role">Cyber Security Enthusiast & Practitioner</div>
-    <div class="exp-place">Independent · Natar, Lampung</div>
+  <div class="section-label">05 / pengalaman</div>
+  <h2 class="section-title">Pengalaman <span class="line"></span></h2>    <div class="exp-card reveal">
+      <div class="exp-year">Berlangsung</div>
+      <div class="exp-role">Penggemar & Praktisi Keamanan Siber</div>
+    <div class="exp-place">Independen · Natar, Lampung</div>
     <div class="exp-desc">
-      Focused on building expertise in cyber security for over 3 years.
-      Including vulnerability assessment, penetration testing, and implementing
-      security best practices on web and network infrastructure.
+      Berfokus membangun keahlian di bidang keamanan siber selama lebih dari 3 tahun,
+      meliputi vulnerability assessment, penetration testing, dan penerapan
+      praktik keamanan terbaik pada infrastruktur web dan jaringan.
     </div>
   </div>
 
   <div class="exp-card reveal">
-    <div class="exp-year">2023 — Present</div>
-    <div class="exp-role">Active Student — Information Technology</div>
+    <div class="exp-year">2023 — Sekarang</div>
+    <div class="exp-role">Mahasiswa Aktif — Teknologi Informasi</div>
     <div class="exp-place">Politeknik Negeri Lampung · Bandar Lampung</div>
     <div class="exp-desc">
-      Pursuing a degree in Information Technology with a focus on developing
-      technical competencies in web development, cloud computing, UI/UX design,
-      and information security.
+      Menempuh pendidikan Teknologi Informasi dengan fokus mengembangkan
+      kompetensi teknis dalam pengembangan web, komputasi awan, desain UI/UX,
+      dan keamanan informasi.
     </div>
   </div>    <div class="exp-card reveal">
-      <div class="exp-year">2023 — Present</div>
+      <div class="exp-year">2023 — Sekarang</div>
       <div class="exp-role">Full-Stack & Cloud Developer</div>
-    <div class="exp-place">Personal Projects & Collaboration</div>
+    <div class="exp-place">Proyek Pribadi & Kolaborasi</div>
     <div class="exp-desc">
-      Building various digital solutions using Python, React, PostgreSQL, and
-      cloud platforms. Actively using GitHub for version control and N8N for
-      workflow automation.
+      Membangun berbagai solusi digital menggunakan Python, React, PostgreSQL, dan
+      platform cloud. Aktif menggunakan GitHub untuk kontrol versi dan N8N untuk
+      otomasi alur kerja.
     </div>
   </div>
 </section>
@@ -2816,10 +2804,10 @@ footer::after {
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="section-label">06 / contact</div>
-  <h2 class="section-title">Get In Touch <span class="line"></span></h2>
+  <div class="section-label">06 / kontak</div>
+  <h2 class="section-title">Hubungi Saya <span class="line"></span></h2>
   <p class="contact-lead">
-    Have an interesting project or collaboration in mind? Feel free to reach out through any of the platforms below.
+    Punya proyek menarik atau ingin berkolaborasi? Silakan hubungi saya melalui salah satu platform di bawah ini.
   </p>
   <div class="contact-grid reveal">
 
@@ -2888,9 +2876,9 @@ footer::after {
 
 <!-- FOOTER -->
 <footer>
-  <a class="to-top" href="#hero">Back to top <i class="fas fa-arrow-up"></i></a>
-  <p>Made with <span>♥</span> by <span>Riza Asrofi</span> · 2026</p>
-  <p style="margin-top:4px">Politeknik Negeri Lampung · Information Technology</p>
+  <a class="to-top" href="#hero">Kembali ke atas <i class="fas fa-arrow-up"></i></a>
+  <p>Dibuat dengan <span>♥</span> oleh <span>Riza Asrofi</span> · 2026</p>
+  <p style="margin-top:4px">Politeknik Negeri Lampung · Teknologi Informasi</p>
 </footer>
 
 <!-- MODAL -->
